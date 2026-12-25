@@ -1,0 +1,11 @@
+{
+  "id": "FINAL",
+  "model": "resnet18",
+  "width": 32,
+  "size": 64,
+  "epochs": 20,
+  "lr": 0.0005,
+  "smooth": 0.05,
+  "flips": true,
+  "fine": true
+}

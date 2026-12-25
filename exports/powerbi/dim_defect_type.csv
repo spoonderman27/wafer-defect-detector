@@ -1,0 +1,10 @@
+﻿defect_id,defect_type,is_defect,looks_like,often_linked_to,first_look
+0,none,0,"The failed dies are spread without a clear shape. Mostly few, sometimes many.",Normal background.,Nothing special. Watch the yield.
+1,Center,1,A group of failed dies in the middle of the wafer.,"Often linked to spin or dispense problems, uneven polishing (CMP), or the middle of a process chamber.",Coating and polishing steps
+2,Donut,1,A ring of failed dies between the middle and the edge.,"Often linked to the photoresist layer (the light-sensitive layer), spin problems, or a tool problem.","Coating step, batch of the resist"
+3,Edge-Loc,1,A group of failed dies at one part of the edge.,"Often linked to contact during handling, a local fault at the edge, or uneven polishing.",Handling robots and grippers
+4,Edge-Ring,1,A band of failed dies around the whole edge.,Often linked to edge effects when a layer is added (deposition) or removed (etching).,Edge parts of the process chamber
+5,Loc,1,A group of failed dies that is not in the middle and not at the edge.,No clear cause was found in the sources. A local fault is only a guess.,Compare with other wafers of the same lot
+6,Near-full,1,Almost every die failed.,"Often linked to a gross fault, for example a wrong recipe or a skipped step.",Process history of the lot
+7,Random,1,"Very many failed dies everywhere, about half on average, without a clear shape.",Often linked to particles or general contamination.,Particle counts
+8,Scratch,1,A thin line or arc of failed dies.,"Often linked to handling, or to the polishing tool (CMP) when it is an arc.","Handling path, polishing tool"

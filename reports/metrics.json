@@ -1,0 +1,56 @@
+{
+  "dataset": {
+    "labelled": 172950,
+    "after_cleaning": 169680
+  },
+  "split": {
+    "train": 121591,
+    "val": 24053,
+    "test": 24036
+  },
+  "baseline": {
+    "name": "LightGBM, class weights",
+    "test_macro_f1": 0.8747,
+    "test_accuracy": 0.9704,
+    "test_macro_f1_ci95": [
+      0.8545,
+      0.8889
+    ],
+    "per_class_f1": {
+      "none": 0.9864,
+      "Center": 0.9324,
+      "Donut": 0.8537,
+      "Edge-Loc": 0.8128,
+      "Edge-Ring": 0.9793,
+      "Loc": 0.747,
+      "Near-full": 0.9524,
+      "Random": 0.8658,
+      "Scratch": 0.7427
+    }
+  },
+  "final": {
+    "name": "ResNet18, 64 px",
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "test_macro_f1": 0.9119,
+    "test_macro_f1_ci95": [
+      0.8952,
+      0.9254
+    ],
+    "test_accuracy": 0.9822,
+    "per_class_f1": {
+      "none": 0.9924,
+      "Center": 0.9511,
+      "Donut": 0.9112,
+      "Edge-Loc": 0.8791,
+      "Edge-Ring": 0.9893,
+      "Loc": 0.8277,
+      "Near-full": 0.9524,
+      "Random": 0.9138,
+      "Scratch": 0.7901
+    }
+  }
+}

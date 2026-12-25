@@ -1,0 +1,17 @@
+{
+  "name": "Wafer defect detector",
+  "short_name": "Wafer maps",
+  "description": "Finds defect patterns on wafer maps. Personal learning project on public data.",
+  "id": "../",
+  "start_url": "../",
+  "scope": "../",
+  "display": "standalone",
+  "background_color": "#f4f6f7",
+  "theme_color": "#ffffff",
+  "lang": "en",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

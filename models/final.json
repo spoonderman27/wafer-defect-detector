@@ -1,0 +1,78 @@
+{
+  "name": "ResNet18, 64 px",
+  "version": "1.1",
+  "date": "2026-12-25",
+  "recipe": {
+    "id": "FINAL",
+    "model": "resnet18",
+    "width": 32,
+    "depth": 2,
+    "drop": 0.2,
+    "pretrained": true,
+    "fine": true,
+    "size": 64,
+    "keep_fails": true,
+    "epochs": 20,
+    "batch": 256,
+    "lr": 0.0005,
+    "weight_decay": 0.01,
+    "schedule": "cosine",
+    "sampling": 0.0,
+    "none_share": 1.0,
+    "class_weight": 0.0,
+    "loss": "ce",
+    "gamma": 2.0,
+    "smooth": 0.05,
+    "flips": true,
+    "rotate": false,
+    "noise": 0.0,
+    "ema": 0.0,
+    "amp": true,
+    "seed": 0
+  },
+  "size": 64,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "used_seeds": [
+    2
+  ],
+  "val_macro_f1_each_seed": [
+    0.917035674041426,
+    0.9125383385930009,
+    0.9178300276208131
+  ],
+  "val_macro_f1_average": 0.9180853651355952,
+  "val_macro_f1": 0.9178300276208131,
+  "val_accuracy": 0.9811665904460982,
+  "temperature": 0.7062984699983436,
+  "val_calibration_error_before": 0.04240629203957999,
+  "val_calibration_error_after": 0.005017480582391553,
+  "check_limits": {
+    "none": 0.988,
+    "defect": 0.88
+  },
+  "val_share_to_person": 0.04830998212281212,
+  "baseline_name": "LightGBM, class weights",
+  "baseline_val_macro_f1": 0.8731314472822252,
+  "baseline_val_accuracy": 0.9708144514197813,
+  "classes": [
+    "none",
+    "Center",
+    "Donut",
+    "Edge-Loc",
+    "Edge-Ring",
+    "Loc",
+    "Near-full",
+    "Random",
+    "Scratch"
+  ],
+  "train_minutes": [
+    30.06452133258184,
+    30.044448832670845,
+    30.04496954282125
+  ],
+  "missed_weight": 10
+}

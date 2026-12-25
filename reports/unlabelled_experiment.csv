@@ -1,0 +1,4 @@
+seed,final_recipe_val_macro_f1,with_unlabelled_val_macro_f1,difference,last_epoch_val_macro_f1,minutes
+0,0.917,0.9225,0.0055,0.9145,60.0087
+1,0.9125,0.9244,0.0119,0.9226,60.96
+2,0.9178,0.9171,-0.0007,0.9155,51.7847

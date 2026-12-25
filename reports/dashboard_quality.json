@@ -1,0 +1,450 @@
+{
+  "scores": {
+    "dummy": {
+      "macro_f1": 0.10177543258317173,
+      "accuracy": 0.8449825262106839
+    },
+    "baseline": {
+      "name": "LightGBM, class weights",
+      "macro_f1": 0.8747,
+      "accuracy": 0.9704,
+      "per_class_f1": {
+        "none": 0.9864,
+        "Center": 0.9324,
+        "Donut": 0.8537,
+        "Edge-Loc": 0.8128,
+        "Edge-Ring": 0.9793,
+        "Loc": 0.747,
+        "Near-full": 0.9524,
+        "Random": 0.8658,
+        "Scratch": 0.7427
+      }
+    },
+    "final": {
+      "name": "ResNet18, 64 px",
+      "macro_f1": 0.9119,
+      "ci95": [
+        0.8952,
+        0.9254
+      ],
+      "accuracy": 0.9822,
+      "per_class_f1": {
+        "none": 0.9924,
+        "Center": 0.9511,
+        "Donut": 0.9112,
+        "Edge-Loc": 0.8791,
+        "Edge-Ring": 0.9893,
+        "Loc": 0.8277,
+        "Near-full": 0.9524,
+        "Random": 0.9138,
+        "Scratch": 0.7901
+      }
+    }
+  },
+  "confusion": [
+    [
+      20168,
+      23,
+      2,
+      54,
+      5,
+      39,
+      0,
+      2,
+      17
+    ],
+    [
+      21,
+      613,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      2,
+      0,
+      77,
+      0,
+      0,
+      3,
+      0,
+      0,
+      1
+    ],
+    [
+      59,
+      1,
+      2,
+      651,
+      17,
+      11,
+      1,
+      2,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      7,
+      1439,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      56,
+      15,
+      4,
+      17,
+      0,
+      406,
+      0,
+      0,
+      7
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      20,
+      1,
+      0
+    ],
+    [
+      3,
+      1,
+      1,
+      6,
+      0,
+      3,
+      0,
+      106,
+      0
+    ],
+    [
+      25,
+      1,
+      0,
+      1,
+      0,
+      14,
+      0,
+      0,
+      128
+    ]
+  ],
+  "calibration": {
+    "before": 0.04089501889831396,
+    "after": 0.004330670401853214,
+    "bins": [
+      {
+        "confidence": 0.4591703712940216,
+        "accuracy": 0.4090909090909091,
+        "wafers": 22
+      },
+      {
+        "confidence": 0.5498978495597839,
+        "accuracy": 0.5,
+        "wafers": 102
+      },
+      {
+        "confidence": 0.6504586935043335,
+        "accuracy": 0.6052631578947368,
+        "wafers": 114
+      },
+      {
+        "confidence": 0.7483111023902893,
+        "accuracy": 0.5661764705882353,
+        "wafers": 136
+      },
+      {
+        "confidence": 0.8535104990005493,
+        "accuracy": 0.6722689075630253,
+        "wafers": 238
+      },
+      {
+        "confidence": 0.9932628273963928,
+        "accuracy": 0.9922298595397686,
+        "wafers": 23423
+      }
+    ]
+  },
+  "check": {
+    "limits": {
+      "none": 0.988,
+      "defect": 0.88
+    },
+    "missed_weight": 10,
+    "val_share": 0.04830998212281212,
+    "test_share": 0.044932601098352475,
+    "test_wafers_to_person": 1080,
+    "test_accuracy_rest": 0.9941627461230179,
+    "test_macro_f1_rest": 0.9626260115897808,
+    "test_errors_caught": 0.6869158878504673,
+    "test_errors_left": 134,
+    "defects": 3726,
+    "missed": 167,
+    "missed_unseen": 36,
+    "normal": 20310,
+    "false_alarms": 142,
+    "first_version": {
+      "limit": 0.97,
+      "share": 0.04380928607089366,
+      "missed_unseen": 60,
+      "errors_left": 98,
+      "accuracy_rest": 0.9957359787669147
+    },
+    "curve": [
+      {
+        "cost": 0.08,
+        "none": 0.992,
+        "defect": 0.92,
+        "share": 0.06406685236768803,
+        "missed": 18,
+        "false_alarms": 38,
+        "chosen": false
+      },
+      {
+        "cost": 0.09,
+        "none": 0.991,
+        "defect": 0.91,
+        "share": 0.05808007317174573,
+        "missed": 20,
+        "false_alarms": 41,
+        "chosen": false
+      },
+      {
+        "cost": 0.1,
+        "none": 0.99,
+        "defect": 0.9,
+        "share": 0.05400573733006278,
+        "missed": 23,
+        "false_alarms": 46,
+        "chosen": false
+      },
+      {
+        "cost": 0.12,
+        "none": 0.988,
+        "defect": 0.88,
+        "share": 0.04830998212281212,
+        "missed": 28,
+        "false_alarms": 53,
+        "chosen": true
+      },
+      {
+        "cost": 0.15,
+        "none": 0.985,
+        "defect": 0.85,
+        "share": 0.04178272980501393,
+        "missed": 34,
+        "false_alarms": 63,
+        "chosen": false
+      },
+      {
+        "cost": 0.2,
+        "none": 0.98,
+        "defect": 0.8,
+        "share": 0.03479815407641459,
+        "missed": 44,
+        "false_alarms": 75,
+        "chosen": false
+      },
+      {
+        "cost": 0.3,
+        "none": 0.97,
+        "defect": 0.7,
+        "share": 0.02627530869330229,
+        "missed": 65,
+        "false_alarms": 92,
+        "chosen": false
+      },
+      {
+        "cost": 0.45,
+        "none": 0.955,
+        "defect": 0.55,
+        "share": 0.018750259842847047,
+        "missed": 77,
+        "false_alarms": 119,
+        "chosen": false
+      },
+      {
+        "cost": 0.7,
+        "none": 0.93,
+        "defect": 0.3,
+        "share": 0.013012929780069014,
+        "missed": 94,
+        "false_alarms": 137,
+        "chosen": false
+      }
+    ],
+    "curve_wafers": 24053,
+    "curve_defects": 3720,
+    "extra_share": 0.17700539823846956
+  },
+  "stress": [
+    {
+      "name": "Normal wafers",
+      "macro_f1": 0.9178300276208131,
+      "meaning": "The starting point for the other tests."
+    },
+    {
+      "name": "All failed dies removed",
+      "macro_f1": 0.10179886550814321,
+      "meaning": "Without failed dies it always says \u201cno pattern\u201d. That is right: it does not invent a defect."
+    },
+    {
+      "name": "Failed dies moved to random places",
+      "macro_f1": 0.27727288929708416,
+      "meaning": "The number of failed dies and the wafer size stay, the pattern is gone. A low score is good: the model needs the pattern."
+    },
+    {
+      "name": "Wafer turned by 90 degrees",
+      "macro_f1": 0.9188254429638383,
+      "meaning": "Should stay close to the starting point."
+    },
+    {
+      "name": "2% of the dies changed at random",
+      "macro_f1": 0.890541532824235,
+      "meaning": "A little test noise."
+    },
+    {
+      "name": "5% of the dies changed at random",
+      "macro_f1": 0.8501549192715498,
+      "meaning": "Strong noise. Shows how fast the score falls."
+    }
+  ],
+  "heat": [
+    {
+      "class": "none",
+      "failed_share_in_hot_area": 0.12007360525479042,
+      "failed_share_everywhere": 0.13122777343537734
+    },
+    {
+      "class": "Center",
+      "failed_share_in_hot_area": 0.39735985198337187,
+      "failed_share_everywhere": 0.2182572543177704
+    },
+    {
+      "class": "Donut",
+      "failed_share_in_hot_area": 0.44662743389974946,
+      "failed_share_everywhere": 0.2588585064635802
+    },
+    {
+      "class": "Edge-Loc",
+      "failed_share_in_hot_area": 0.367775850133636,
+      "failed_share_everywhere": 0.16681096877670193
+    },
+    {
+      "class": "Edge-Ring",
+      "failed_share_in_hot_area": 0.32643543322703816,
+      "failed_share_everywhere": 0.13696815796602935
+    },
+    {
+      "class": "Loc",
+      "failed_share_in_hot_area": 0.39447575300301,
+      "failed_share_everywhere": 0.15598627609679866
+    },
+    {
+      "class": "Near-full",
+      "failed_share_in_hot_area": 0.939601471327275,
+      "failed_share_everywhere": 0.8958802642183088
+    },
+    {
+      "class": "Random",
+      "failed_share_in_hot_area": 0.5932020279256628,
+      "failed_share_everywhere": 0.5550573082906263
+    },
+    {
+      "class": "Scratch",
+      "failed_share_in_hot_area": 0.14549855621246938,
+      "failed_share_everywhere": 0.09565088324353495
+    }
+  ],
+  "heat_test": {
+    "wafers": 300,
+    "before": 0.9732012830177943,
+    "hottest": 0.5304223895072937,
+    "random": 0.8933154344558716
+  },
+  "two_patterns": {
+    "wafers": 1000,
+    "names_one_of_them": 0.746,
+    "nobody_checks": 0.696,
+    "sure_right": 0.547,
+    "sure_wrong": 0.149
+  },
+  "label_agreement": {
+    "pairs": 3189,
+    "with_defect": 106,
+    "different": 14
+  },
+  "lot_change": {
+    "lots": 12,
+    "by_luck": 0.505,
+    "runs": 200
+  },
+  "after_test": {
+    "gain": {
+      "macro_f1": 0.0372078159990028,
+      "ci95": [
+        0.019711179041920313,
+        0.05830582479680755
+      ]
+    },
+    "one_of_each_near_copy": {
+      "wafers": 23767,
+      "macro_f1": 0.9069493830095993,
+      "baseline_macro_f1": 0.8713608866911924
+    },
+    "without_telling_sizes": {
+      "wafers": 22929,
+      "macro_f1": 0.9078836232967998,
+      "baseline_macro_f1": 0.8671350723655453
+    },
+    "rest_same_as_label": {
+      "defects": 0.9734645199761479,
+      "none": 0.9977043158861341,
+      "Center": 0.9933110367892977,
+      "Donut": 0.971830985915493,
+      "Edge-Loc": 0.9577235772357724,
+      "Edge-Ring": 0.9992942836979535,
+      "Loc": 0.9057071960297767,
+      "Near-full": 0.9473684210526315,
+      "Random": 0.9611650485436893,
+      "Scratch": 0.8984375
+    },
+    "defect_answers": {
+      "confidence": 0.9632577896118164,
+      "right": 0.929478519319103
+    }
+  },
+  "speed": {
+    "wafers_per_second": 193,
+    "threads": 4,
+    "batch": 64,
+    "milliseconds_for_one": 6.0,
+    "lowest": 132,
+    "highest": 193
+  },
+  "limits": [
+    "Between 60% and 88% confidence it is too sure: here it is right in 61% of the wafers, but its average confidence is 76%. These wafers go to a person.",
+    "It gives one answer for each wafer. We put two patterns on one wafer 1,000 times. In 55% of them it was sure about one of the two, and in 15% it was sure about a name that is not on the wafer. Nobody would check these wafers.",
+    "Labels are often a matter of opinion. 3,189 maps are in the data twice, in two lots. In 106 of these pairs at least one label is a defect, and in 14 of them (13%) the two labels are different. So no model can reach a score of 1 here.",
+    "It knows only 8 defect patterns. A new kind of defect gets one of these names, or \u201cno pattern\u201d.",
+    "It was tested only on this public dataset. Other products, tools or factories need a new test first.",
+    "Near-full has only 21 wafers in the test, so its score can change much by luck.",
+    "Only wafers with a label are used. The share of defects here is not the defect rate of a factory.",
+    "Some wafer sizes have only one kind of defect in this dataset, so the size may help the model a little.",
+    "The heatmap is a rough hint with 8 x 8 cells. For a ring it often marks only one part of the ring, and for Near-full it says nothing.",
+    "It shows a pattern, not a cause. An engineer must find the cause."
+  ]
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; base-uri 'none'; form-action 'self'">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wafer defect detector</title>
+<meta name="description" content="Finds defect patterns on wafer maps. Personal learning project on the public WM-811K dataset.">
+<meta name="robots" content="noindex">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#ffffff">
+<link rel="manifest" href="static/app.webmanifest">
+<link rel="icon" href="static/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="static/icon-180.png">
+<link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Go to the content</a>
+<div class="frame">
+  <nav class="menu" aria-label="Pages">
+    <a class="brand" href="#/overview"><img src="static/icon.svg" alt="" width="36" height="36"><span>Wafer defect <br>detector</span></a>
+    <div id="links"></div>
+    <p class="note">Personal learning project on the public WM-811K dataset.<br><a href="#/about">About, and use it on an iPhone</a></p>
+  </nav>
+  <header class="bar">
+    <a class="back" id="back" hidden></a>
+    <h1 id="title">Overview</h1>
+    <div id="find-top"></div>
+    <button id="words" class="plain" aria-haspopup="dialog">Words <span aria-hidden="true">?</span></button>
+  </header>
+  <main id="main" tabindex="-1"></main>
+</div>
+<div id="tip" role="status" hidden></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="wafer-dialog" aria-labelledby="wafer-title"></dialog>
+<dialog id="words-dialog" aria-labelledby="words-title"></dialog>
+<noscript>This page needs JavaScript. Please turn it on in the browser.</noscript>
+<script type="module" src="static/js/main.js"></script>
+</body>
+</html>

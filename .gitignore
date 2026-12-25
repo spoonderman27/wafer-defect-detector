@@ -1,0 +1,17 @@
+data/
+.venv/
+__pycache__/
+.pytest_cache/
+*.pkl
+*.pt
+*.db
+*.log
+.env
+.claude/settings.local.json
+tmp/
+models/runs/
+models/torch_cache/
+models/best.onnx
+phone_app/
+tmp/
+github/
